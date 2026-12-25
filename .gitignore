@@ -5,3 +5,5 @@ notebooks/data/
 notebooks/*.pt
 notebooks/*.pth
 notebooks/ru_bpe_tokenizer.json
+
+/Запустить.command
